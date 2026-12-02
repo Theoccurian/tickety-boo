@@ -811,7 +811,9 @@
     },
     "harvard-team-coaxes-stem-cells-into-early-human-trunk-like-structures": {
       "media_id": "18124806050075569",
-      "posted_at": "2026-12-02T16:07:16+00:00"
+      "posted_at": "2026-12-02T16:07:16+00:00",
+      "story_tried": true,
+      "story_id": "18109614575654999"
     }
   }
 }
