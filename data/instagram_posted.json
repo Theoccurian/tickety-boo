@@ -819,7 +819,9 @@
     },
     "warren-buffetts-remaining-fortune-is-going-to-charity-after-his-death": {
       "media_id": "18127091437938666",
-      "posted_at": "2026-12-03T09:22:00+00:00"
+      "posted_at": "2026-12-03T09:22:00+00:00",
+      "story_tried": true,
+      "story_id": "18154933354561644"
     }
   }
 }
