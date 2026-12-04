@@ -827,7 +827,9 @@
     },
     "planet-hunters-find-unexpected-triple-star-system-28-light-years-from": {
       "media_id": "18063719357648448",
-      "posted_at": "2026-12-04T11:02:08+00:00"
+      "posted_at": "2026-12-04T11:02:08+00:00",
+      "story_tried": true,
+      "story_id": "18460989199132340"
     }
   }
 }
